@@ -1,0 +1,4 @@
+python-telegram-bot==21.10
+openai>=1.54.0
+python-dotenv==1.0.1
+imageio-ffmpeg>=0.5.1
